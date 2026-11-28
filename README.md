@@ -1,8 +1,7 @@
 # Projet Python – Pipeline CI GitHub Actions
 
-![Tests](https://github.com/TON_USER/TON_REPO/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/2sse32/pipeline-tests-python/actions/workflows/tests.yml/badge.svg)
 
-> Remplace `TON_USER` et `TON_REPO` par ton nom d'utilisateur GitHub et le nom du dépôt.
 
 ## Objectif
 Lancer automatiquement les tests unitaires (pytest) à chaque `push` et `pull request` sur la branche `main`, grâce à GitHub Actions.
