@@ -27,3 +27,4 @@ pytest -v --cov=src
 3. Installe les dépendances
 4. Exécute les tests avec un rapport de couverture
 5. Sauvegarde le rapport JUnit (`rapport-tests.xml`) en artifact téléchargeable
+Petite modification pour tester reset et reflog 
